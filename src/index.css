@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0d0d0d;
+  color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+:root {
+  --gold: #f0b429;
+  --gold-dark: #c9920a;
+  --surface: #1a1a1a;
+  --surface2: #242424;
+  --border: #2e2e2e;
+  --text-muted: #888888;
+  --danger: #e53e3e;
+  --danger-dark: #c53030;
+  --success: #38a169;
+}
